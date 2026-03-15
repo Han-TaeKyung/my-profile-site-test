@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한태경 | 웹퍼블리셔</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- 헤더 / 히어로 섹션 -->
+    <header class="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500 relative overflow-hidden">
+        <!-- 배경 장식 -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="floating-circle absolute w-72 h-72 bg-white/10 rounded-full -top-20 -left-20"></div>
+            <div class="floating-circle absolute w-96 h-96 bg-white/5 rounded-full -bottom-32 -right-32" style="animation-delay: 1s;"></div>
+            <div class="floating-circle absolute w-48 h-48 bg-white/10 rounded-full top-1/2 right-1/4" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4">
+            <!-- 프로필 이미지 -->
+            <div class="mb-8 fade-in">
+                <div class="w-40 h-40 mx-auto rounded-full bg-white/20 backdrop-blur-sm border-4 border-white/30 flex items-center justify-center shadow-2xl">
+                    <span class="text-5xl font-bold text-white">TK</span>
+                </div>
+            </div>
+
+            <!-- 이름 & 직업 -->
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-4 fade-in" style="animation-delay: 0.2s;">
+                한태경
+            </h1>
+            <p class="text-xl md:text-2xl text-white/90 mb-8 fade-in" style="animation-delay: 0.4s;">
+                웹퍼블리셔
+            </p>
+
+            <!-- 스크롤 안내 -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 fade-in" style="animation-delay: 0.8s;">
+                <button id="scrollDown" class="text-white/70 hover:text-white transition-colors">
+                    <svg class="w-8 h-8 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <main>
+        <!-- 소개 섹션 -->
+        <section id="about" class="py-20 px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">About Me</h2>
+                <div class="w-16 h-1 bg-indigo-500 mx-auto mb-8 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    안녕하세요, <strong class="text-indigo-600">10년차 웹퍼블리셔</strong> 한태경입니다.<br><br>
+                    웹 표준과 접근성을 준수하며, 사용자 경험을 최우선으로 생각합니다.<br>
+                    깔끔하고 효율적인 코드 작성을 지향하며,<br>
+                    최신 웹 기술 트렌드를 꾸준히 학습하고 있습니다.
+                </p>
+            </div>
+        </section>
+
+        <!-- 기술 스택 섹션 -->
+        <section id="skills" class="py-20 px-4 bg-white">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Skills</h2>
+                <div class="w-16 h-1 bg-indigo-500 mx-auto mb-12 rounded-full"></div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <!-- HTML -->
+                    <div class="skill-card group p-6 bg-gray-50 rounded-2xl text-center hover:bg-orange-50 transition-all duration-300 cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-orange-100 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-orange-500">H</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800">HTML5</h3>
+                        <div class="mt-3 h-2 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-orange-500 rounded-full" data-width="95"></div>
+                        </div>
+                    </div>
+
+                    <!-- CSS -->
+                    <div class="skill-card group p-6 bg-gray-50 rounded-2xl text-center hover:bg-blue-50 transition-all duration-300 cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-blue-100 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-blue-500">C</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800">CSS3</h3>
+                        <div class="mt-3 h-2 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-blue-500 rounded-full" data-width="95"></div>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card group p-6 bg-gray-50 rounded-2xl text-center hover:bg-yellow-50 transition-all duration-300 cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-yellow-100 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-yellow-500">JS</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800">JavaScript</h3>
+                        <div class="mt-3 h-2 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-yellow-500 rounded-full" data-width="85"></div>
+                        </div>
+                    </div>
+
+                    <!-- Vue.js -->
+                    <div class="skill-card group p-6 bg-gray-50 rounded-2xl text-center hover:bg-green-50 transition-all duration-300 cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-green-100 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-green-500">V</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800">Vue.js</h3>
+                        <div class="mt-3 h-2 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-green-500 rounded-full" data-width="80"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 연락처 섹션 -->
+        <section id="contact" class="py-20 px-4 bg-gradient-to-br from-indigo-600 to-purple-600">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-white mb-6">Contact</h2>
+                <div class="w-16 h-1 bg-white/50 mx-auto mb-8 rounded-full"></div>
+                <p class="text-white/80 mb-8">
+                    프로젝트 문의나 협업 제안은 언제든지 환영합니다.
+                </p>
+
+                <a href="mailto:htk963@naver.com"
+                   class="inline-flex items-center gap-3 px-8 py-4 bg-white text-indigo-600 rounded-full font-semibold hover:bg-gray-100 hover:scale-105 transition-all duration-300 shadow-lg">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    htk963@naver.com
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="py-6 bg-gray-900 text-center">
+        <p class="text-gray-400 text-sm">
+            &copy; 2025 한태경. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
